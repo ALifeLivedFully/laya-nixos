@@ -1,3 +1,4 @@
+
 { config, lib, pkgs, ... }:
 
 let
@@ -40,9 +41,9 @@ in
       type = lib.types.str;
       default = "cpu";
       description = ''
-        PyTorch device passed through as LAYA_DEVICE. The default package is
-        built with nixpkgs' CPU PyTorch; GPU users must override the package
-        with a CUDA-enabled environment and set the matching device here.
+        PyTorch device passed through as LAYA_DEVICE. The default package
+        uses CPU PyTorch. GPU support requires an appropriately configured
+        replacement package and has not been tested.
       '';
     };
 
@@ -136,3 +137,4 @@ in
       lib.optional cfg.openFirewall cfg.port;
   };
 }
+

@@ -1,0 +1,21 @@
+# Nix build outputs
+/result
+/result-*
+/result*
+
+# VM disks and snapshots
+*.qcow2
+*.qcow2.*
+*.qcow
+*.raw
+
+# Python development
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# uv
+.python-version

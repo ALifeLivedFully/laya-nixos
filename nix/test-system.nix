@@ -1,6 +1,9 @@
 { ... }: {
   imports = [ ./module.nix ];
 
+  boot.loader.grub.enable = false;
+  boot.loader.systemd-boot.enable = false;
+
   # boot.isContainer = true;
 
   fileSystems."/" = {
@@ -11,9 +14,6 @@
   networking.hostName = "laya-test";
 
   services.laya.enable = true;
-
-  users.users.root.initialPassword = "laya-test";
-  services.getty.autologinUser = "root";
 
   virtualisation.diskSize = 10 * 1024;
   # virtualisation.vmVariant.virtualisation.memorySize = 6144;
