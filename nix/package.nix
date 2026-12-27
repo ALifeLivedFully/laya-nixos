@@ -1,3 +1,4 @@
+
 {
   lib,
   python313,
@@ -62,10 +63,17 @@ let
       fastapi
       uvicorn
       python-multipart
+      pillow
+      torchvision
     ];
 
     doCheck = false;
-    pythonImportsCheck = [ "laya" "laya.serve" ];
+    pythonImportsCheck = [
+      "laya"
+      "laya.serve"
+      "PIL"
+      "torchvision"
+    ];
 
     meta = {
       description = "Non-autoregressive typed decision engine";
